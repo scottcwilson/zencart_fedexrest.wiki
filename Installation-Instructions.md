@@ -1,6 +1,5 @@
-Full installation instructions for this module coming soon. 
-
-If you want to get started, create a Developer account and get a FedEx API Key and Secret Key.
+Installing this module requires a FedEx Developer account, which is used to create a FedEx API Key and Secret Key.
+There are a number of steps here, and these screens may change over time.  Contact your FedEx account rep if you need help.
 
 ### Installing this module in your cart
 - ftp the two PHP files to your cart.

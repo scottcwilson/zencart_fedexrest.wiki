@@ -58,5 +58,10 @@ Click the "I understand" button on the confirm popup.
 - You may have to refresh the page after creating an account, which will happen in a separate tab.
 - Click the "Create" button once everything is done, and you'll get your production keys. 
 
+<kbd>
+<img width="600" alt="keys" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/036b9466-cbec-4dc1-b7fe-e51b05f1515d">
+</kbd>
+
+
 You now have an API Key and Secret Key.  Use these in the configuration screen for Zen Cart FedEx REST Shipping.
 

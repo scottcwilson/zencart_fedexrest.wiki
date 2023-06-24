@@ -16,9 +16,47 @@ If you want to get started, create a Developer account and get a FedEx API Key a
 - Create an Organization: Click My Projects on the left, then Create an Organization.
 
 <kbd>
-<img width="600" style="border: 1px solid black" alt="step1" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/bfef3d38-ef66-4ea5-8424-154bb7c08623">
+<img width="600" alt="step1" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/bfef3d38-ef66-4ea5-8424-154bb7c08623">
 </kbd>
 
 <kbd>
-<img width="839" style="border: 1px solid black" alt="step2" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/337edc20-022a-4ed1-a7e2-4c190a068db8">
+<img width="839" alt="step2" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/337edc20-022a-4ed1-a7e2-4c190a068db8">
 </kbd>
+
+- Answer the Questions in the Create an Organization form as follows: 
+  - I NEED API ACCESS BECAUSE: I work for a company that ships with FedEx and needs to integrate FedEx APIs into their system.
+  - Company Name and Company Website - your name and URL
+  - Organization Name - Pick a name, such as "<Your Company> Zen Cart"
+  - Skip the Invite Users step.
+<img width="600" alt="step3" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/031a5147-42aa-4146-a6a4-35d918cd268c">
+
+- On the next page, Create a Project (you may also do this by clicking the My Projects link on the Purple sidebar menu). 
+  - I NEED API ACCESS BECAUSE: I work for a company that ships with FedEx and needs to integrate FedEx APIs into their system.
+  - Project Name - pick a name such as "<Your Company> Zen Cart"
+  - In the Select APIs area, check "Rates and Transit Times." 
+
+<kbd>
+<img width="600" alt="step4" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/e6d0d24c-ce94-416a-a71c-5bb046b5110a">
+</kbd>
+
+<kbd>
+<img width="600" alt="step4b" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/c7d0f7df-be97-41b8-bf66-cceef7c60356">
+</kbd>
+
+Click the "I understand" button on the confirm popup. 
+
+- Accept Terms on the next page
+
+- On the Configure your Project page, select the countries you ship to and press the Create button.
+
+- On the Project Overview page, click the Production Key tab.  You will have to create a shipping account if you don't have one.  Click "Add an Account" to do this. 
+
+<kbd>
+<img width="600" alt="step5" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/193dd120-b5dc-415d-a814-fa9ecf98c472">
+</kbd>
+
+- You may have to refresh the page after creating an account, which will happen in a separate tab.
+- Click the "Create" button once everything is done, and you'll get your production keys. 
+
+You now have an API Key and Secret Key.  Use these in the configuration screen for Zen Cart FedEx REST Shipping.
+

@@ -30,7 +30,7 @@ There are a number of steps here, and these screens may change over time.  Conta
 <img width="600" alt="step3" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/031a5147-42aa-4146-a6a4-35d918cd268c">
 
 - On the next page, Create a Project (you may also do this by clicking the My Projects link on the Purple sidebar menu). 
-  - I NEED API ACCESS BECAUSE: I work for a company that ships with FedEx and needs to integrate FedEx APIs into their system.
+  - I work for a company that: Ships with FedEx and needs to integrate FedEx APIs into their system.
   - Project Name - pick a name such as "<Your Company> Zen Cart"
   - In the Select APIs area, check "Rates and Transit Times." 
 

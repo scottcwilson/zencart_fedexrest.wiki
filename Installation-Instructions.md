@@ -1,6 +1,8 @@
 Installing this module requires a FedEx Developer account, which is used to create a FedEx API Key and Secret Key.
 There are a number of steps here, and these screens may change over time.  Contact your FedEx account rep if you need help.
 
+Before you start, be sure you have your FedEx account number and billing address handy.  
+
 ### Installing this module in your cart
 - ftp the two PHP files to your cart.
   - includes/languages/english/modules/shipping/fedexrest.php

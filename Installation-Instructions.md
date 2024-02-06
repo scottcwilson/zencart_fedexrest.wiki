@@ -54,7 +54,7 @@ Click the "I understand" button on the confirm popup.
 
 - On the Configure your Project page, select the countries you ship to and press the Create button.
 
-- On the Project Overview page, click the Production Key tab.  You will have to create a shipping account if you don't have one.  Click "Add an Account" to do this. 
+- On the Project Overview page, click the Production Key tab.  You will have to create a shipping account if you don't have one.  Click "Add an Account" to do this. You will need your account number and billing address.
 
 <kbd>
 <img width="600" alt="step5" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/193dd120-b5dc-415d-a814-fa9ecf98c472">

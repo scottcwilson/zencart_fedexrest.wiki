@@ -3,6 +3,8 @@ There are a number of steps here, and these screens may change over time.  Conta
 
 Before you start, be sure you have your FedEx account number and billing address handy.  
 
+If you'd like to express your appreciation for this software, you may [donate here](https://www.thatsoftwareguy.com/store/index.php?main_page=index&cPath=11). 
+
 ### Installing this module in your cart
 - ftp the two PHP files to your cart.
   - includes/languages/english/modules/shipping/fedexrest.php

@@ -16,6 +16,24 @@ If you'd like to express your appreciation for this software, you may [donate he
 
 - Login to your [FedEx Account](https://www.fedex.com/).
 - Go to the [Developer Portal](https://developer.fedex.com/api/en-us/home.html)
+
+### Creating a Shipping Account 
+You will need your account number and billing address to do this. 
+
+<img width="400" alt="fedex_add_shipping_account" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/1dd9c63a-1add-4fd9-8629-062496918c3a">
+
+If you are a contractor, note that the Create Account step needs to be done by an employee of the firm you are working for:
+
+![Screenshot 2024-08-06 at 3 52 34 PM](https://github.com/user-attachments/assets/c825264f-162a-44bb-a11e-1c0d1f3bcce9)
+
+Here is the Create Account form: 
+
+<kbd>
+<img width="600" alt="step5" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/193dd120-b5dc-415d-a814-fa9ecf98c472">
+</kbd>
+
+### Creating API Keys 
+
 - Create an Organization: Click My Projects on the left, then Create an Organization.
 
 <kbd>
@@ -34,10 +52,7 @@ If you'd like to express your appreciation for this software, you may [donate he
 <img width="600" alt="step3" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/031a5147-42aa-4146-a6a4-35d918cd268c">
 
 
-- At this point, you *may* have to create a Shipping Account if you do not have one set up with FedEx.  You will need your account number and billing address to do this. 
-
-<img width="400" alt="fedex_add_shipping_account" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/1dd9c63a-1add-4fd9-8629-062496918c3a">
-
+- At this point, you *may* have to create a Shipping Account if you do not have one set up with FedEx.  See the instructions above for doing this. 
 
 - On the next page, Create a Project (you may also do this by clicking the My Projects link on the Purple sidebar menu). 
   - I work for a company that: Ships with FedEx and needs to integrate FedEx APIs into their system.
@@ -58,19 +73,7 @@ Click the "I understand" button on the confirm popup.
 
 - On the Configure your Project page, select the countries you ship to and press the Create button.
 
-- On the Project Overview page, click the Production Key tab.  You will have to create a shipping account if you don't have one.  Click "Add an Account" to do this. You will need your account number and billing address.
-
-If you are a contractor, note that the Create Account step needs to be done by an employee of the firm you are working for:
-
-![Screenshot 2024-08-06 at 3 52 34 PM](https://github.com/user-attachments/assets/c825264f-162a-44bb-a11e-1c0d1f3bcce9)
-
-Here is the Create Account form: 
-
-<kbd>
-<img width="600" alt="step5" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/193dd120-b5dc-415d-a814-fa9ecf98c472">
-</kbd>
-
-
+- On the Project Overview page, click the Production Key tab.  You will have to create a shipping account if you don't have one.  Click "Add an Account" to do this, then see instructions above for creating an account.
 
 - You may have to refresh the page after creating an account, which will happen in a separate tab.
 - Click the "Create" button once everything is done, and you'll get your production keys. 

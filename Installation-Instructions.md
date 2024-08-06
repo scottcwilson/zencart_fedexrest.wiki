@@ -60,9 +60,17 @@ Click the "I understand" button on the confirm popup.
 
 - On the Project Overview page, click the Production Key tab.  You will have to create a shipping account if you don't have one.  Click "Add an Account" to do this. You will need your account number and billing address.
 
+If you are a contractor, note that the Create Account step needs to be done by an employee of the firm you are working for:
+
+![Screenshot 2024-08-06 at 3 52 34 PM](https://github.com/user-attachments/assets/c825264f-162a-44bb-a11e-1c0d1f3bcce9)
+
+Here is the Create Account form: 
+
 <kbd>
 <img width="600" alt="step5" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/193dd120-b5dc-415d-a814-fa9ecf98c472">
 </kbd>
+
+
 
 - You may have to refresh the page after creating an account, which will happen in a separate tab.
 - Click the "Create" button once everything is done, and you'll get your production keys. 

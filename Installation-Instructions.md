@@ -20,16 +20,15 @@ If you'd like to express your appreciation for this software, you may [donate he
 ### Creating a Shipping Account 
 You will need your account number and billing address to do this. 
 
-
-
-If you are a contractor, note that the Create Account step needs to be done by an employee of the firm you are working for:
-
-![Screenshot 2024-08-06 at 3 52 34 PM](https://github.com/user-attachments/assets/c825264f-162a-44bb-a11e-1c0d1f3bcce9)
+If you are a contractor, note that the Create Account step needs to be done by an employee of the firm you are working for.
 
 Here is the Create Account form: 
 
 <img width="400" alt="fedex_add_shipping_account" src="https://github.com/scottcwilson/zencart_fedexrest/assets/4391638/1dd9c63a-1add-4fd9-8629-062496918c3a">
 
+After adding the account, you will be asked to sign the EULA.
+
+![Screenshot 2024-08-06 at 3 52 34 PM](https://github.com/user-attachments/assets/c825264f-162a-44bb-a11e-1c0d1f3bcce9)
 
 ### Creating API Keys 
 
